@@ -1,0 +1,1 @@
+* When the ship moves to left/right it tilts into that direction
